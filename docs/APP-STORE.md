@@ -132,7 +132,8 @@ lower rating risks a rejection if a reviewer opens a source with adult channels.
 
 ## Export compliance
 
-Already answered in the app (`ITSAppUsesNonExemptEncryption = false`): only the encryption the system provides.
+Non-exempt since the WireGuard tunnel (ADR 0013). `ITSAppUsesNonExemptEncryption` is deliberately not set, so each build shows
+"Missing Compliance" in App Store Connect; the answers and the technical description are in `docs/export-compliance.md`.
 
 ## Screenshots (required for a store release, not for TestFlight)
 

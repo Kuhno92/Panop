@@ -89,6 +89,9 @@ sportapi.ai key travels) is possible but needs a new record type in the CloudKit
   `YES`**, and App Store Connect will ask the export-compliance questions for each build (mass-market
   self-classification under BIS 740.17(b)(1), an annual self-classification report, and France's declaration for
   distribution there). The tunnel is linked into every build, so a build flag would not avoid this.
+- Update, December 2026: App Store Connect refuses an upload that declares `YES` without the key of an approved encryption
+  document, and it issues a key only when a document has to be uploaded (distribution in France). The key is therefore not
+  set at all, and each build is answered in App Store Connect; see `docs/export-compliance.md`.
 - App Review may read the tunnel as VPN functionality (Guideline 5.4). Suggested wording for the review notes: *"Panop
   can optionally send its own connections (playlists, guides, streams) through the user's own WireGuard configuration.
   It is a per-app proxy inside the app; it creates no system VPN, uses no Network Extension and offers no VPN service."*
