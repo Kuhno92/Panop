@@ -22,5 +22,12 @@ struct AppConfigurationTests {
             let modes = Bundle(for: AppServices.self).object(forInfoDictionaryKey: "UIBackgroundModes") as? [String]
             #expect(modes?.contains("audio") == true)
         }
+    #elseif os(tvOS)
+        @Test
+        func `the tvOS app does not declare background audio`() {
+            // App Review rejects it: tvOS playback stops at the Home screen.
+            let modes = Bundle(for: AppServices.self).object(forInfoDictionaryKey: "UIBackgroundModes") as? [String]
+            #expect(modes?.contains("audio") != true)
+        }
     #endif
 }

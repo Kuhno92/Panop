@@ -242,6 +242,9 @@ Two settings live in `Config/Panop-Info.plist`, merged into the generated Info.p
   playlist and Xtream requests are not media loads.
 - **Background audio** (`UIBackgroundModes` = `audio`). The build setting
   `INFOPLIST_KEY_UIBackgroundModes` produced nothing in the built app, so it had to move here.
+  iOS only: tvOS builds use `Config/Panop-tvOS-Info.plist` (`INFOPLIST_FILE[sdk=appletv*]`), the same
+  file without `audio`, because App Review rejected it there (tvOS playback does not continue at the
+  Home screen). Change both files together.
 
 ## 9. Repository layout
 

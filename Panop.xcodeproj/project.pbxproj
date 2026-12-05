@@ -452,6 +452,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/Panop-Info.plist";
+				"INFOPLIST_FILE[sdk=appletvos*]" = "Config/Panop-tvOS-Info.plist";
+				"INFOPLIST_FILE[sdk=appletvsimulator*]" = "Config/Panop-tvOS-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Panop;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
@@ -495,6 +497,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/Panop-Info.plist";
+				"INFOPLIST_FILE[sdk=appletvos*]" = "Config/Panop-tvOS-Info.plist";
+				"INFOPLIST_FILE[sdk=appletvsimulator*]" = "Config/Panop-tvOS-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Panop;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
